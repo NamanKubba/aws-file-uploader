@@ -2,7 +2,7 @@
 
 A full-stack file workspace for uploading, previewing, downloading, renaming, and deleting files. The cloud setup stores private objects in **Amazon S3** and records file ownership, metadata, and activity in **MongoDB**.
 
-The browser demo starts with sample files. It uses IndexedDB on your device, so you can try the workflow without setting up a cloud account.
+The [live browser demo](https://cloud-file-manager-henna.vercel.app) starts with sample files. It uses IndexedDB on your device, so you can try the workflow without setting up a cloud account.
 
 ![Cloud File Manager dashboard with upload controls, sample files, and the activity navigation](docs/dashboard.png)
 
